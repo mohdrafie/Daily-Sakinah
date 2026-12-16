@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0F6B54"/>
+  <g transform="translate(256, 256)">
+    <!-- Subtle 8-point geometric star frame -->
+    <rect x="-112" y="-112" width="224" height="224" rx="16" fill="none" stroke="#E8F3EE" stroke-opacity="0.28" stroke-width="10"/>
+    <rect x="-112" y="-112" width="224" height="224" rx="16" transform="rotate(45)" fill="none" stroke="#E8F3EE" stroke-opacity="0.28" stroke-width="10"/>
+    <!-- Crescent moon -->
+    <path d="M 28 -86 A 88 88 0 1 0 92 60 A 68 68 0 1 1 28 -86 Z" fill="#FFFFFF"/>
+    <!-- Morning star -->
+    <polygon points="56,-48 63,-30 82,-23 63,-16 56,2 49,-16 30,-23 49,-30" fill="#F2E2B8"/>
+  </g>
+</svg>

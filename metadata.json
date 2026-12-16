@@ -1,0 +1,6 @@
+{
+  "name": "Sakinah — Daily Quotes & Solat",
+  "description": "Daily Islamic quotes for your iOS lock screen, accurate solat notifications with suggested doa, and a personal saved library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
